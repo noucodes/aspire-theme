@@ -89,7 +89,7 @@
         "cookie-banner-0": {
           "type": "text",
           "settings": {
-            "text": "<p>We use cookies and similar technologies to provide the best experience on our website. <a href=\"/en-us/policies/privacy-policy\">Privacy Policy</a></p>",
+            "text": "<p>We use cookies and similar technologies to provide the best experience on our website. <a href=\"/policies/privacy-policy\">Privacy Policy</a></p>",
             "text_size": "typeset",
             "secondary_color": false
           }
