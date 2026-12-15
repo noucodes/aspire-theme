@@ -11,17 +11,6 @@
   "name": "t:sections.header-group.name",
   "type": "header",
   "sections": {
-    "custom_liquid_AdNCjM": {
-      "type": "custom-liquid",
-      "name": "t:sections.custom-liquid.presets.name",
-      "settings": {
-        "custom_liquid": "<div class=\"aspire-christmas-banner\">\n  <img\n    src=\"https://cdn.shopify.com/s/files/1/0442/5180/7899/files/Aspire_Christmas_Banner.png?v=1797378699\"\n    alt=\"Aspire Christmas Banner\"\n    loading=\"eager\"\n    fetchpriority=\"high\"\n  >\n</div>\n\n<style>\n  .aspire-christmas-banner {\n    width: 100%;\n    max-width: 100%;\n    overflow: hidden;\n    line-height: 0;\n  }\n\n  .aspire-christmas-banner img {\n    display: block;\n    width: 100%;\n    height: auto;\n    object-fit: contain;\n  }\n</style>",
-        "full_width": true,
-        "show_divider": false,
-        "padding_top": 36,
-        "padding_bottom": 0
-      }
-    },
     "announcement-bar": {
       "type": "announcement-bar",
       "blocks": {
@@ -176,7 +165,7 @@
         "enable_transparent_header_collection": false,
         "enable_transparent_header_custom": "",
         "show_transparent_header_border": false,
-        "transparent_text_color": "#ffffff",
+        "transparent_text_color": "#EC6E00",
         "enable_highlight": false,
         "highlight_labels": "",
         "highlight_style": "marker",
@@ -189,13 +178,24 @@
         "gradient_background": "",
         "colors_highlight": "#ec6e00",
         "padding_top": 12,
-        "padding_bottom": 12
+        "padding_bottom": 16
+      }
+    },
+    "custom_liquid_AdNCjM": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<div class=\"aspire-christmas-banner\">\n  <img\n    src=\"https://cdn.shopify.com/s/files/1/0442/5180/7899/files/Aspire_Christmas_Banner.png?v=1797378699\"\n    alt=\"Aspire Christmas Banner\"\n    loading=\"eager\"\n    fetchpriority=\"high\"\n  >\n</div>\n\n<style>\n  .aspire-christmas-banner {\n    width: 100%;\n    max-width: 100%;\n    overflow: hidden;\n    line-height: 0;\n  }\n\n  .aspire-christmas-banner img {\n    display: block;\n    width: 100%;\n    height: auto;\n    object-fit: contain;\n  }\n</style>",
+        "full_width": true,
+        "show_divider": false,
+        "padding_top": 100,
+        "padding_bottom": 40
       }
     }
   },
   "order": [
-    "custom_liquid_AdNCjM",
     "announcement-bar",
-    "header"
+    "header",
+    "custom_liquid_AdNCjM"
   ]
 }
