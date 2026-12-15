@@ -143,6 +143,33 @@
         "padding_bottom": 0
       }
     },
+    "image_banner_hhLbja": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Aspire_Christmas_Banner.png",
+        "image_position": "center center",
+        "text_box_position": "middle-center",
+        "text_alignment": "center",
+        "image_ratio": "adapt",
+        "show_text_box": false,
+        "full_width": true,
+        "show_divider": false,
+        "image_behavior": "none",
+        "mobile_text_alignment": "center",
+        "mobile_image_ratio": "auto",
+        "stack_images_on_mobile": true,
+        "show_text_below": true,
+        "colors_button_label": "#1a1b18",
+        "colors_button_background": "#ffffff",
+        "colors_text": "#ffffff",
+        "colors_overlay": "#000000",
+        "colors_overlay_opacity": 0,
+        "colors_highlight": "#ffb503",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
     "scrolling-promo": {
       "type": "scrolling-promotion",
       "blocks": {
@@ -744,8 +771,8 @@
         "column_BC4jM7": {
           "type": "column",
           "settings": {
-            "background_color": "#D59E09",
-            "heading_color": "#FFFFFF",
+            "background_color": "#d59e09",
+            "heading_color": "#ffffff",
             "text_color": "#333333",
             "title": "Brushed Brass",
             "title_size": "h3",
@@ -763,8 +790,8 @@
         "column_JJVaUh": {
           "type": "column",
           "settings": {
-            "background_color": "#91918F",
-            "heading_color": "#0A0A0A",
+            "background_color": "#91918f",
+            "heading_color": "#0a0a0a",
             "text_color": "#333333",
             "title": "Brushed Nickel",
             "title_size": "h3",
@@ -803,7 +830,7 @@
           "settings": {
             "background_color": "#2b2b2b",
             "heading_color": "#ffffff",
-            "text_color": "#FFFFFF",
+            "text_color": "#ffffff",
             "title": "Matte Black",
             "title_size": "h3",
             "text": "<p>Make a bold statement with Matte Black tapware and fixtures designed to add striking contrast.</p>",
@@ -1166,6 +1193,7 @@
   },
   "order": [
     "hero-slideshow",
+    "image_banner_hhLbja",
     "scrolling-promo",
     "shop-by-room",
     "tab_collage_76hnbn",
