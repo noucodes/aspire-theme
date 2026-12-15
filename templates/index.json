@@ -145,6 +145,7 @@
     },
     "image_banner_hhLbja": {
       "type": "image-banner",
+      "disabled": true,
       "name": "t:sections.image-banner.presets.name",
       "settings": {
         "image": "shopify://shop_images/Aspire_Christmas_Banner.png",
