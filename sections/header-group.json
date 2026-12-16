@@ -185,7 +185,7 @@
       "type": "custom-liquid",
       "name": "t:sections.custom-liquid.presets.name",
       "settings": {
-        "custom_liquid": "<div class=\"aspire-christmas-banner\">\n  <img\n    src=\"https://cdn.shopify.com/s/files/1/0442/5180/7899/files/Aspire_Christmas_Banner.png?v=1797378699\"\n    alt=\"Aspire Christmas Banner\"\n    loading=\"eager\"\n    fetchpriority=\"high\"\n  >\n</div>\n\n<style>\n  .aspire-christmas-banner {\n    width: 100%;\n    max-width: 100%;\n    overflow: hidden;\n    line-height: 0;\n  }\n\n  .aspire-christmas-banner img {\n    display: block;\n    width: 100%;\n    height: auto;\n    object-fit: contain;\n  }\n</style>",
+        "custom_liquid": "<div class=\"aspire-christmas-banner\">\n  <img\n    src=\"https://cdn.shopify.com/s/files/1/0442/5180/7899/files/Christmas_Banner.png?v=1797379607\"\n    alt=\"Aspire Christmas Banner\"\n    loading=\"eager\"\n    fetchpriority=\"high\"\n  >\n</div>\n\n<style>\n  .aspire-christmas-banner {\n    width: 100%;\n    max-width: 100%;\n    overflow: hidden;\n    line-height: 0;\n  }\n\n  .aspire-christmas-banner img {\n    display: block;\n    width: 100%;\n    height: auto;\n    object-fit: contain;\n  }\n</style>",
         "full_width": true,
         "show_divider": false,
         "padding_top": 100,
