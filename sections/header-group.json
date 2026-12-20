@@ -16,9 +16,8 @@
       "blocks": {
         "announce-1": {
           "type": "announcement",
-          "disabled": true,
           "settings": {
-            "text": "Free standard shipping on orders over $1,000",
+            "text": "Our Customer Service team is on Christmas break and returns 4 January 2027.",
             "text_on_mobile": "Free shipping on orders over $1,000 AUD",
             "text_size": 13,
             "link": "",
@@ -165,7 +164,7 @@
         "enable_transparent_header_collection": false,
         "enable_transparent_header_custom": "",
         "show_transparent_header_border": false,
-        "transparent_text_color": "#EC6E00",
+        "transparent_text_color": "#ec6e00",
         "enable_highlight": false,
         "highlight_labels": "",
         "highlight_style": "marker",
