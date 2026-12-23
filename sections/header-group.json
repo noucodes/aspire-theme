@@ -17,8 +17,8 @@
         "announce-1": {
           "type": "announcement",
           "settings": {
-            "text": "Our Customer Service team is on Christmas break and returns 4 January 2027.",
-            "text_on_mobile": "Free shipping on orders over $1,000 AUD",
+            "text": "Our Customer Service team is on Christmas break from 18 December and returns 4 January 2027.",
+            "text_on_mobile": "Customer Service returns 4 January 2027",
             "text_size": 13,
             "link": "",
             "enable_highlight": false,
@@ -39,6 +39,7 @@
         },
         "announce-3": {
           "type": "announcement",
+          "disabled": true,
           "settings": {
             "text": "Find a stockist near you — view all locations",
             "text_on_mobile": "Find a stockist near you",
@@ -56,8 +57,8 @@
       ],
       "settings": {
         "only_homepage": false,
-        "layout": "marquee",
-        "mobile_layout": "marquee",
+        "layout": "carousel",
+        "mobile_layout": "carousel",
         "autorotate": true,
         "autorotate_speed": 5,
         "show_navigation": true,
